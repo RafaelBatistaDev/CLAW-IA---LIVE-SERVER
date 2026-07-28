@@ -5,6 +5,31 @@ Todas as mudanças notáveis neste projeto serão documentadas aqui.
 O formato é baseado no [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/),
 e este projeto adere ao [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.0] - 2025-07-28
+
+### Adicionado
+- Configuração ESLint para linting moderno (TSLint substituído)
+- Arquivos `.vscode/launch.json`, `tasks.json` e `extensions.json` para desenvolvimento padronizado
+- Arquivo `.editorconfig` para consistência entre editores
+- Arquivo `.vscodeignore` para empacotamento correto
+- Scripts `lint` e `lint:fix` no package.json
+
+### Modificado
+- `tsconfig.json` atualizado com strict mode, target ES2020 e opções modernas
+- TypeScript atualizado de v4.7 para v5.7
+- README.md reformulado com tabelas, badges e documentação completa
+- CHANGELOG.md seguindo padrão Keep a Changelog
+- Categorias da extensão expandidas no marketplace
+- Ativação simplificada para apenas `"*"`
+
+### Corrigido
+- Mensagem de erro "porta não está em uso" → "porta já está em uso"
+- Validação duplicada de path traversal removida
+- Código morto (`openInternalPanel`) removido
+- Header deprecado `X-XSS-Protection` removido
+- Dependência não utilizada `express-rate-limit` removida
+- Métodos não utilizados (`sanitizeForHTML`, `validateFileExtension`) removidos
+
 ## [1.1.4] - 2025-04-11
 
 ### Adicionado

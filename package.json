@@ -2,7 +2,7 @@
   "name": "claw-ia-live-server",
   "displayName": "CLAW IA - Live Server",
   "description": "Servidor local para Visual Studio Code com live reload, HTTPS automático, multi-root e abertura na URL ativa do servidor.",
-  "version": "1.1.4",
+  "version": "1.2.0",
   "publisher": "RafaelBatista",
   "author": {
     "name": "Rafael Batista",
@@ -341,7 +341,7 @@
     "compile": "tsc -p ./",
     "lint": "eslint src/ --ext .ts",
     "lint:fix": "eslint src/ --ext .ts --fix",
-    "package": "vsce package --out claw-ia-live-server-1.1.4.vsix",
+    "package": "vsce package --out claw-ia-live-server-1.2.0.vsix",
     "watch": "tsc -watch -p ./"
   },
   "devDependencies": {
